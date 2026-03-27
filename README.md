@@ -60,11 +60,11 @@ python -m venv venv_name
 venv_name\Scripts\activate
 ```
 **You should see:** `(venv)` prefix in your terminal.
-![venv activation](screenshots\venv_activation.png)
+![venv activation](screenshots/venv_activation.png)
 
 Possible errors:
 - If your powershell is blocking your script execution, execute the below command
-![venv activation error](screenshots\scripterror.png)
+![venv activation error](screenshots/scripterror.png)
 
 ```bash
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
@@ -88,7 +88,7 @@ dot -V
 # Should output: dot - graphviz version X.X.X
 ```
 
-![Graphviz verify](screenshots\graphviz_verify.png)
+![Graphviz verify](screenshots/graphviz_verify.png)
 
 **If "dot" command not found:**
 - Add Graphviz to PATH manually:
@@ -111,7 +111,7 @@ sudo apt-get install graphviz graphviz-dev
 ```bash
 pip install -r requirements.txt
 ```
-![Requirements install](screenshots\req.png)
+![Requirements install](screenshots/req.png)
 
 - Installation might take some time
 - Sometimes you might encounter a timeout error due to network issues, please check your internet and re execute the command for successful installation
@@ -125,7 +125,7 @@ NOTEARS needs to be installed separately from GitHub:
 ```bash
 pip install git+https://github.com/xunzheng/notears.git
 ```
-![Notears install](screenshots\notearsinstall.png)
+![Notears install](screenshots/notearsinstall.png)
 **Note:** If you encounter issues with NOTEARS installation, the project will still run - NOTEARS is only used in notebook 03.
 
 
@@ -135,11 +135,11 @@ pip install git+https://github.com/xunzheng/notears.git
 Each notebook depends on outputs from previous ones.
 - install jupyter and python extensions in vs code
 - In each notebook choose kernel on top right
-![kernel](screenshots\choosevenv.png)
+![kernel](screenshots/choosevenv.png)
 
 ### Notebook 01: Exploratory Data Analysis
 
-![EDA run](screenshots\EDA.png) 
+![EDA run](screenshots/EDA.png) 
 - Click on Run all
 **File:** `01_data_exploration.ipynb`   
 **Outputs:**
@@ -149,7 +149,7 @@ Each notebook depends on outputs from previous ones.
 **Key Finding:** G2 strongly correlates with G3 (r=0.92), masking root causes.
 
 ### Notebook 02: Data Preprocessing
-![Preprocess run](screenshots\preprocess.png) 
+![Preprocess run](screenshots/preprocess.png) 
 - Click on Run all
 **File:** `02_preprocessing.ipynb`  
 **Outputs:**
@@ -159,7 +159,7 @@ Each notebook depends on outputs from previous ones.
 **Why two datasets?** Intermediate grades mask root causes schools can intervene on.
 
 ### Notebook 03: Causal Discovery
-![discovery run](screenshots\discovery.png) 
+![discovery run](screenshots/discovery.png) 
 - After executing first cell, restart kernel
 - then click on run all
 **File:** `03_causal_discovery.ipynb`  
@@ -171,7 +171,7 @@ Each notebook depends on outputs from previous ones.
 
 
 ### Notebook 04: Causal Inference
-![inference run](screenshots\inference.png) 
+![inference run](screenshots/inference.png) 
 - Click on Run all
 
 **File:** `04_causal_inference.ipynb`  
